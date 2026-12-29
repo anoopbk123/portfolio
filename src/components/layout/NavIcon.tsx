@@ -1,5 +1,5 @@
 import {
-  Briefcase,
+  Building2,
   Cpu,
   FolderKanban,
   GraduationCap,
@@ -13,7 +13,7 @@ interface NavIconProps {
 }
 
 const ICON_MAP = {
-  experience: Briefcase,
+  experience: Building2,
   projects: FolderKanban,
   skills: Cpu,
   education: GraduationCap,
@@ -22,7 +22,7 @@ const ICON_MAP = {
 
 export function NavIcon({ sectionId, className }: NavIconProps) {
   const Icon =
-    ICON_MAP[sectionId as keyof typeof ICON_MAP] ?? Briefcase;
+    ICON_MAP[sectionId as keyof typeof ICON_MAP] ?? Building2;
 
   return <Icon className={cn("h-4 w-4 shrink-0", className)} aria-hidden="true" />;
 }
