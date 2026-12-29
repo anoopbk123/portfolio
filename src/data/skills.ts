@@ -7,7 +7,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       "SSR/ISR web applications, complex stateful workflows, and accessible responsive interfaces.",
     items: [
       "React.js",
-      "Next.js (SSR/ISR)",
+      "Next.js",
       "TypeScript",
       "JavaScript (ES6+)",
       "Redux",
@@ -16,6 +16,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       "CSS3",
       "Bootstrap",
       "Responsive Design",
+      "Figma",
     ],
   },
   {
@@ -29,6 +30,9 @@ export const SKILL_GROUPS: SkillGroup[] = [
       "RESTful APIs",
       "Prisma ORM",
       "JWT / OAuth Authentication",
+      "Socket.IO",
+      "Firebase Cloud Messaging (FCM)",
+      "Web Push Notifications",
     ],
   },
   {
@@ -46,16 +50,6 @@ export const SKILL_GROUPS: SkillGroup[] = [
     ],
   },
   {
-    domain: "Real-Time & Messaging",
-    description:
-      "Bi-directional event streams and scalable push notification pipelines.",
-    items: [
-      "Socket.IO",
-      "Firebase Cloud Messaging (FCM)",
-      "Web Push Notifications",
-    ],
-  },
-  {
     domain: "DevOps & Tooling",
     description:
       "Automated release pipelines, containerized environments, and agile delivery.",
@@ -64,7 +58,6 @@ export const SKILL_GROUPS: SkillGroup[] = [
       "GitHub Actions / CI/CD Pipelines",
       "Docker",
       "Jira",
-      "Figma",
       "Agile / Scrum",
     ],
   },
