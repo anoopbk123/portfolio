@@ -18,7 +18,6 @@ export function Education() {
       <Container>
         <SectionHeading
           id="education-heading"
-          index="04 // Education & Recognition"
           title="Academic Foundation & Awards"
           subtitle="Postgraduate computer science training, industry recognition, and IIT NPTEL certifications."
         />

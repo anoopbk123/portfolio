@@ -13,7 +13,6 @@ export function EngineeringLinks() {
       <Container>
         <SectionHeading
           id="engineering-links-heading"
-          index="05 // Profiles & Writing"
           title="Engineering Activity"
           subtitle="Code repositories, technical writing, and problem-solving profiles."
           className="mb-8"

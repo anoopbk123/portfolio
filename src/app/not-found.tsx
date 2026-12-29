@@ -8,7 +8,7 @@ export default function NotFound() {
     <main className="flex min-h-[60vh] items-center py-20">
       <Container className="max-w-xl text-center">
         <p className="font-mono text-xs font-medium tracking-widest text-accent uppercase">
-          404 // Route Not Found
+          404
         </p>
         <h1 className="mt-3 text-3xl font-bold tracking-tight text-primary">
           Page not found

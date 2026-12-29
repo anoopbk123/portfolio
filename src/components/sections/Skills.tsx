@@ -14,7 +14,6 @@ export function Skills() {
       <Container>
         <SectionHeading
           id="skills-heading"
-          index="03 // Technical Skills"
           title="Core Stack & Architecture"
           subtitle="Technologies and engineering practices used across production full-stack systems."
         />

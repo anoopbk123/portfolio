@@ -15,7 +15,6 @@ export function Contact() {
       <Container>
         <SectionHeading
           id="contact-heading"
-          index="06 // Contact"
           title="Let’s Connect"
           subtitle="Available for full-stack, frontend, and backend engineering roles (remote, hybrid, or on-site)."
         />
@@ -42,11 +41,6 @@ export function Contact() {
                   {SITE_CONFIG.phone}
                 </a>
               </div>
-              <p className="mt-4 max-w-prose text-xs text-muted">
-                Resume PDF is served from <code className="font-mono text-secondary">/resume.pdf</code>{" "}
-                (ensure your final PDF is placed at{" "}
-                <code className="font-mono text-secondary">public/resume.pdf</code>).
-              </p>
             </div>
 
             <div className="flex flex-wrap items-center gap-3 lg:justify-end">

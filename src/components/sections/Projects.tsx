@@ -13,7 +13,6 @@ export function Projects() {
       <Container>
         <SectionHeading
           id="projects-heading"
-          index="02 // Projects & Case Studies"
           title="Selected Systems & Applications"
           subtitle="Production architecture from enterprise ERP systems alongside full-stack and academic projects."
         />

@@ -2,7 +2,7 @@ import { cn } from "@/lib/utils";
 
 interface SectionHeadingProps {
   id?: string;
-  index: string;
+  index?: string;
   title: string;
   subtitle?: string;
   className?: string;
@@ -17,12 +17,17 @@ export function SectionHeading({
 }: SectionHeadingProps) {
   return (
     <div className={cn("mb-10 max-w-2xl", className)}>
-      <p className="font-mono text-xs font-medium tracking-widest text-accent uppercase">
-        {index}
-      </p>
+      {index ? (
+        <p className="font-mono text-xs font-medium tracking-widest text-accent uppercase">
+          {index}
+        </p>
+      ) : null}
       <h2
         id={id}
-        className="mt-2 text-2xl font-semibold tracking-tight text-primary sm:text-3xl"
+        className={cn(
+          "text-2xl font-semibold tracking-tight text-primary sm:text-3xl",
+          index && "mt-2",
+        )}
       >
         {title}
       </h2>

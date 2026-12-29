@@ -14,7 +14,6 @@ export function Experience() {
       <Container>
         <SectionHeading
           id="experience-heading"
-          index="01 // Experience"
           title="Engineering Timeline"
           subtitle="Production full-stack delivery, backend performance optimization, and team leadership."
         />

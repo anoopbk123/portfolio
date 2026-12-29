@@ -12,7 +12,7 @@ export const SITE_CONFIG: SiteConfig = {
   relocationNote: "Open to Relocation",
   email: "anoopkavalakkal@gmail.com",
   phone: "+91 89431 01607",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/Anoop_Resume.pdf",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://anoopbk.dev",
   socials: [
     {

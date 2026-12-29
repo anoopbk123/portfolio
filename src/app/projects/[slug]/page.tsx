@@ -81,7 +81,7 @@ export default async function ProjectDetailPage({
               id="problem-heading"
               className="font-mono text-xs font-medium tracking-wider text-muted uppercase"
             >
-              01 // Problem Statement
+              Problem Statement
             </h2>
             <p className="mt-3 max-w-prose text-base leading-relaxed text-secondary">
               {project.problem}
@@ -93,7 +93,7 @@ export default async function ProjectDetailPage({
               id="decision-heading"
               className="font-mono text-xs font-medium tracking-wider text-muted uppercase"
             >
-              02 // Engineering Decision
+              Engineering Decision
             </h2>
             <p className="mt-3 max-w-prose text-base leading-relaxed text-secondary">
               {project.engineeringDecision}
@@ -105,7 +105,7 @@ export default async function ProjectDetailPage({
               id="outcome-heading"
               className="font-mono text-xs font-medium tracking-wider text-accent uppercase"
             >
-              03 // Outcome & Impact
+              Outcome & Impact
             </h2>
             <p className="mt-3 max-w-prose text-base leading-relaxed text-primary">
               {project.outcome}
@@ -117,7 +117,7 @@ export default async function ProjectDetailPage({
               id="architecture-heading"
               className="font-mono text-xs font-medium tracking-wider text-muted uppercase"
             >
-              04 // Architecture Notes
+              Architecture Notes
             </h2>
             <ul className="mt-4 space-y-3 rounded-xl border border-hairline bg-surface p-6">
               {project.architectureNotes.map((note) => (
