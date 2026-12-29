@@ -8,6 +8,7 @@ import { SITE_CONFIG } from "@/data/site";
 import { Container } from "@/components/ui/Container";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import { MobileMenu } from "@/components/layout/MobileMenu";
+import { NavIcon } from "@/components/layout/NavIcon";
 import { buttonClasses } from "@/components/ui/Button";
 
 export function Navbar() {
@@ -63,16 +64,24 @@ export function Navbar() {
             {NAV_ITEMS.map((item) => {
               const isActive = activeSection === item.sectionId;
               return (
-                <a
+                  <a
                   key={item.href}
                   href={`/${item.href}`}
-                  className={`inline-flex min-h-[40px] items-center rounded-md px-3 text-sm font-medium transition-colors ${
+                  className={`group inline-flex min-h-[40px] items-center gap-2 rounded-md px-3 text-sm font-medium transition-colors ${
                     isActive
                       ? "text-accent"
                       : "text-secondary hover:text-primary"
                   }`}
                 >
-                  {item.label}
+                  <NavIcon
+                    sectionId={item.sectionId}
+                    className={
+                      isActive
+                        ? "text-accent"
+                        : "text-muted transition-colors group-hover:text-accent"
+                    }
+                  />
+                  <span>{item.label}</span>
                 </a>
               );
             })}

@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { FileDown, X } from "lucide-react";
 import { NAV_ITEMS } from "@/lib/constants";
 import { SITE_CONFIG } from "@/data/site";
+import { NavIcon } from "@/components/layout/NavIcon";
 import { buttonClasses } from "@/components/ui/Button";
 
 interface MobileMenuProps {
@@ -71,15 +72,19 @@ export function MobileMenu({ open, activeSection, onClose }: MobileMenuProps) {
             return (
               <a
                 key={item.href}
-                href={item.href}
+                href={`/${item.href}`}
                 onClick={onClose}
-                className={`flex min-h-[44px] items-center rounded-lg px-3.5 text-base font-medium transition-colors ${
+                className={`flex min-h-[44px] items-center gap-3 rounded-lg px-3.5 text-base font-medium transition-colors ${
                   isActive
                     ? "bg-accent-soft text-accent"
                     : "text-secondary hover:bg-surface hover:text-primary"
                 }`}
               >
-                {item.label}
+                <NavIcon
+                  sectionId={item.sectionId}
+                  className={isActive ? "text-accent" : "text-muted"}
+                />
+                <span>{item.label}</span>
               </a>
             );
           })}
