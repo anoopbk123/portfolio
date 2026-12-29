@@ -19,13 +19,13 @@ export function Contact() {
           subtitle="Available for full-stack, frontend, and backend engineering roles (remote, hybrid, or on-site)."
         />
 
-        <div className="rounded-2xl border border-hairline bg-surface p-6 sm:p-10">
+        <div className="rounded-2xl border border-hairline bg-surface p-5 sm:p-10">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-3 lg:items-center">
-            <div className="lg:col-span-2">
+            <div className="min-w-0 lg:col-span-2">
               <p className="font-mono text-xs font-medium tracking-wider text-accent uppercase">
                 Direct Contact
               </p>
-              <h3 className="mt-2 text-2xl font-semibold text-primary">
+              <h3 className="mt-2 break-words text-lg font-semibold text-primary sm:text-2xl">
                 {SITE_CONFIG.email}
               </h3>
               <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-secondary">
