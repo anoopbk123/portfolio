@@ -87,7 +87,7 @@ function SkillCarouselTrack({
 
   return (
     <div
-      className="relative overflow-hidden py-2"
+      className="relative overflow-hidden"
       role="region"
       aria-roledescription="carousel"
       aria-label={label}
@@ -103,7 +103,7 @@ function SkillCarouselTrack({
 
       <div
         ref={emblaRef}
-        className="overflow-hidden cursor-grab active:cursor-grabbing"
+        className="overflow-hidden py-3 cursor-grab active:cursor-grabbing"
       >
         <div className="flex touch-pan-y">
           {slides.map((item, idx) => (
